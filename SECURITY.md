@@ -2,4 +2,4 @@
 
 ## Сообщить об уязвимости
 
-Если ты обнаружил уязвимость — создай [issue](https://github.com/naylour/irel/issues) в репозитории.
+Если ты обнаружил уязвимость — создай [issue](https://github.com/naylour/irsal/issues) в репозитории.

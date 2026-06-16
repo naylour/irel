@@ -1,4 +1,7 @@
 [tools]
 fnox = "1.25.1"
 hk = "1.48.0"
-zig = "0.16.0"
+zig = "0.15.2"
+
+[env]
+HK_PKL_BACKEND = "pklr"
